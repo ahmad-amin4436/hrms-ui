@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Running%20Data/hrms/src/app/page.tsx"],"sourcesContent":["\"use client\";\n\nimport { useEffect } from \"react\";\nimport { useRouter } from \"next/navigation\";\n\nexport default function Home() {\n  const router = useRouter();\n\n  useEffect(() => {\n    // Redirect to login page when app starts\n    router.push(\"/login\");\n  }, [router]);\n\n  return null; // or a loading spinner if you want\n}\n"],"names":[],"mappings":";;;;AAEA;AACA;AAHA;;;AAKe,SAAS;IACtB,MAAM,SAAS,IAAA,+IAAS;IAExB,IAAA,kNAAS,EAAC;QACR,yCAAyC;QACzC,OAAO,IAAI,CAAC;IACd,GAAG;QAAC;KAAO;IAEX,OAAO,MAAM,mCAAmC;AAClD","debugId":null}}]
+}
